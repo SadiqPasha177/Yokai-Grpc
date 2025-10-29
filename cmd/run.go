@@ -1,7 +1,7 @@
 package cmd
 
 import (
-	"github.com/ankorstore/yokai-grpc-template/internal"
+	"github.com/sadiqpasha177/yokai-grpc/internal"
 	"github.com/spf13/cobra"
 )
 

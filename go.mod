@@ -1,4 +1,4 @@
-module github.com/ankorstore/yokai-grpc-template
+module github.com/sadiqpasha177/yokai-grpc
 
 go 1.24
 

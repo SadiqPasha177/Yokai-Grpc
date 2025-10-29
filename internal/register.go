@@ -1,8 +1,8 @@
 package internal
 
 import (
-	"github.com/ankorstore/yokai-grpc-template/internal/service"
-	"github.com/ankorstore/yokai-grpc-template/proto"
+	"github.com/sadiqpasha177/yokai-grpc/internal/service"
+	"github.com/sadiqpasha177/yokai-grpc/proto"
 	"github.com/ankorstore/yokai/fxgrpcserver"
 	"go.uber.org/fx"
 )
